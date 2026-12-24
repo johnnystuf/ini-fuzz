@@ -1,0 +1,17 @@
+# build outputs
+fuzz_ini
+fuzz_standalone
+*.o
+*.a
+test_ini_parser
+
+# fuzzer artifacts
+crash-*
+leak-*
+oom-*
+timeout-*
+slow-unit-*
+
+# editor/OS noise
+*.swp
+.DS_Store
